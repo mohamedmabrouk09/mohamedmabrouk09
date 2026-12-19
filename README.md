@@ -15,7 +15,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Mabrouk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mabrouk--/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mabrouk--mohamed-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://mabrouk-mohamed.vercel.app/)
 
-Software Engineering student at ENSA Khouribga, focused on backend engineering, cloud, DevOps, and AI.
+Software Engineering student at ENSA Khouribga, focused on backend engineering, DevOps, and AI.
 
 <br>
 
